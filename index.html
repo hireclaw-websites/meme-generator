@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemeGenerator 🎭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 MemeGenerator</h1>
+            <p>Create epic memes in seconds!</p>
+        </header>
+
+        <main class="editor">
+            <div class="canvas-container">
+                <canvas id="memeCanvas" width="600" height="600"></canvas>
+                <div class="canvas-overlay">
+                    <span class="hint">Your meme masterpiece ✨</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="control-section">
+                    <h3>🖼️ Template</h3>
+                    <div class="template-grid" id="templateGrid">
+                        <!-- Templates will be populated by JS -->
+                    </div>
+                    <button id="randomMemeBtn" class="btn btn-fun">🎲 Random Meme</button>
+                </div>
+
+                <div class="control-section">
+                    <h3>📝 Text</h3>
+                    <div class="input-group">
+                        <label for="topText">Top Text</label>
+                        <input type="text" id="topText" placeholder="TOP TEXT" maxlength="100">
+                    </div>
+                    <div class="input-group">
+                        <label for="bottomText">Bottom Text</label>
+                        <input type="text" id="bottomText" placeholder="BOTTOM TEXT" maxlength="100">
+                    </div>
+                </div>
+
+                <div class="control-section">
+                    <h3>⚙️ Style</h3>
+                    <div class="input-group">
+                        <label for="fontSize">Font Size: <span id="fontSizeValue">40</span>px</label>
+                        <input type="range" id="fontSize" min="20" max="80" value="40">
+                    </div>
+                    <div class="input-group">
+                        <label for="textColor">Text Color</label>
+                        <input type="color" id="textColor" value="#ffffff">
+                    </div>
+                    <div class="input-group">
+                        <label for="outlineColor">Outline Color</label>
+                        <input type="color" id="outlineColor" value="#000000">
+                    </div>
+                    <div class="input-group checkbox">
+                        <input type="checkbox" id="allCaps" checked>
+                        <label for="allCaps">ALL CAPS</label>
+                    </div>
+                </div>
+
+                <div class="control-section">
+                    <h3>📤 Upload</h3>
+                    <div class="upload-area" id="uploadArea">
+                        <input type="file" id="imageUpload" accept="image/*" hidden>
+                        <label for="imageUpload" class="upload-label">
+                            <span class="upload-icon">📁</span>
+                            <span>Drop image or click to upload</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="control-section actions">
+                    <button id="downloadBtn" class="btn btn-primary">💾 Download PNG</button>
+                    <button id="resetBtn" class="btn btn-secondary">🔄 Reset</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 💜 for meme lovers everywhere</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
